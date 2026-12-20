@@ -2,7 +2,7 @@ window.PV_CONFIG = {
   "videoSrc": "video.mp4",
   "fps": 30,
   "totalFrames": 2406,
-  "label": "v7",
+  "label": "v8",
   "lsKey": "pv-ep1-comments-v6",
   "segments": [
     [0.0, "イントロ"],
