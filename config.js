@@ -3,7 +3,7 @@ window.PV_CONFIG = {
   "fps": 30,
   "totalFrames": 2510,
   "label": "v9",
-  "lsKey": "pv-ep1-comments-v7",
+  "lsKey": "pv-ep1-comments-v8",
   "segments": [
     [0.0, "イントロ"],
     [1.6, "パッシブ"],
