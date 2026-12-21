@@ -1,8 +1,8 @@
 window.PV_CONFIG = {
   "videoSrc": "video.mp4",
   "fps": 30,
-  "totalFrames": 2221,
-  "label": "リンク編 v5",
+  "totalFrames": 2363,
+  "label": "リンク編 v6",
   "lsKey": "pv-ep2-comments-v2",
   "segments": [
     [0.0, "イントロ"],
