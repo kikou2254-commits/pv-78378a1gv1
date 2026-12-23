@@ -1,8 +1,8 @@
 window.PV_CONFIG = {
   "videoSrc": "video.mp4",
   "fps": 30,
-  "totalFrames": 2348,
-  "label": "ソニック編 v2",
+  "totalFrames": 2353,
+  "label": "ソニック編 v3",
   "lsKey": "pv-ep4-comments-v1",
   "segments": [
     [0.0, "イントロ"],
@@ -13,7 +13,7 @@ window.PV_CONFIG = {
     [34.878, "R スーパーソニック"],
     [40.407, "R 変身中"],
     [48.058, "総評"],
-    [55.592, "総評続き"],
-    [62.643, "今後の調整"]
+    [58.664, "総評続き"],
+    [62.773, "今後の調整"]
   ]
 };
