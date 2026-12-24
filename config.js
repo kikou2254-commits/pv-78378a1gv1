@@ -1,9 +1,9 @@
 window.PV_CONFIG = {
   "videoSrc": "video.mp4",
   "fps": 30,
-  "totalFrames": 2927,
-  "label": "サンズ編 v3",
-  "lsKey": "pv-ep5-comments-v2",
+  "totalFrames": 2885,
+  "label": "サンズ編 v4",
+  "lsKey": "pv-ep5-comments-v3",
   "segments": [
     [0.0, "イントロ"],
     [1.71, "1stパッシブ カルマ"],
