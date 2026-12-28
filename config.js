@@ -1,9 +1,9 @@
 window.PV_CONFIG = {
   "videoSrc": "video.mp4",
   "fps": 30,
-  "totalFrames": 2296,
-  "label": "孫悟空編 v2",
-  "lsKey": "pv-ep7-comments-v2",
+  "totalFrames": 2309,
+  "label": "孫悟空編 v3",
+  "lsKey": "pv-ep7-comments-v3",
   "segments": [
     [0.0, "冒頭"],
     [1.8, "パッシブ"],
